@@ -77,8 +77,7 @@ Special thanks to the 20 challenge authors and coordinators from the OWASP PCCOE
       <a href="https://github.com/Pratikjadhav07">
         <img src="https://github.com/Pratikjadhav07.png?size=100" width="65" height="65" style="border-radius:50%;" alt="Pratik Jadhav" /><br />
         <b>Pratik Jadhav</b>
-      </a><br />
-      <sub>@Pratik8262</sub><br />
+      </a><br />sub>@PratikJadhav07</sub><br />
       <sub>Web Exploitation, Android Rev</sub>
     </td>
     <td align="center" width="20%" valign="top">
