@@ -74,8 +74,8 @@ Special thanks to the 20 challenge authors and coordinators from the OWASP PCCOE
       <sub>The Traveller's Trail, Forensics</sub>
     </td>
     <td align="center" width="20%" valign="top">
-      <a href="https://github.com/Pratik8262">
-        <img src="https://github.com/Pratik8262.png?size=100" width="65" height="65" style="border-radius:50%;" alt="Pratik Jadhav" /><br />
+      <a href="https://github.com/Pratikjadhav07">
+        <img src="https://github.com/Pratikjadhav07.png?size=100" width="65" height="65" style="border-radius:50%;" alt="Pratik Jadhav" /><br />
         <b>Pratik Jadhav</b>
       </a><br />
       <sub>@Pratik8262</sub><br />
